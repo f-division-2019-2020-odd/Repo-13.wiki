@@ -1,4 +1,6 @@
-### New Movies
+![friends](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/aQtbJ1A-friends-tv-show-wallpapers.jpg?raw=true)  
+
+ New Movies
 
 1. KGF
 1. Mission Mangal
