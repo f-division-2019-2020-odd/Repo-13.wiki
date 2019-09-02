@@ -76,9 +76,132 @@ Mine rock crusher
 
  #  Projects On Crushers
 
- ## 1.Crushing cans with an arduino powered arm
+ ## *. Crushing cans with an arduino powered arm
 
-  
+
+  ### Parts/Tools required  
+
+
+ Arduino Uno microcontroller board
+Linear actuator, 6" stroke, 12V 3A.
+H-bridge module with L298 chip.
+Jumper wires, female to male, Adafruit #826 (2)
+Jumper wires, male to male, Adafruit #758 (4)
+Adapter, female barrel jack to screw terminal, Adafruit #368
+Power supply, 12V 3A Adafruit #352
+Wood, 2×4
+Plywood scraps
+Wood screws
+
+### Step 1:-Wire the circuit
+
+Figure A illustrates the wiring diagram for the project.
+
+And Figure B shows a close-up of the Arduino and H-bridge module.
+
+![fig1](https://i1.wp.com/makezine.com/wp-content/uploads/2016/06/cancrusherfiga.jpg?w=620&ssl=1)
+
+
+
+
+![fig2](https://i1.wp.com/makezine.com/wp-content/uploads/2016/06/F05_22-copy.jpg?resize=620%2C452&ssl=1)
+
+
+The L293 module has jumper pins that by default keep its H-bridge circuits enabled, and so only the two Arduino outputs connected to IN1 and IN2 are needed.
+
+Conveniently, the H-bridge module includes a voltage regulator that provides a 5V output that you can connect directly to the 5V pin of the Arduino to supply it with power.
+
+
+### 2.Build the crusher
+
+The basic structure of the crusher is a length of 2×4 wood. At one end, the actuator is anchored using the fixtures supplied with it. The actuator’s shaft is then fixed to a block of wood that crushes cans against an end stop. Two plywood sides help prevent the can escaping while it’s being crushed.
+
+I haven’t used exact dimensions, because your actuator is likely to be a little different in size than mine. The best way to get it right is to place the actuator on the 2×4 and then calculate the spacings. Remember to leave a bit of a gap between the fully extended crushing surface and the end stop; otherwise, the machine might push itself apart.
+
+
+### 3.Programming the arduino
+
+const int in1Pin = 10;
+
+const int in2Pin = 9;
+
+const long crushTime = 30000; //
+
+void setup() { //
+
+pinMode(in1Pin, OUTPUT);
+
+pinMode(in2Pin, OUTPUT);
+
+crush();
+
+stop();
+
+delay(1000);
+
+reverse();
+
+stop();
+
+}
+
+void loop()
+ 
+{
+}
+void crush()
+ {
+
+digitalWrite(in1Pin, LOW);
+
+digitalWrite(in2Pin, HIGH);
+
+delay(crushTime);
+
+}
+
+void reverse()
+
+ {
+
+
+digitalWrite(in1Pin, HIGH);
+
+digitalWrite(in2Pin, LOW);
+
+delay(crushTime);
+
+}
+void stop()
+
+ {
+
+digitalWrite(in1Pin, LOW);
+
+digitalWrite(in2Pin, LOW);
+
+}
+
+
+### 4. Smash cans:-
+
+
+Push the Reset button on the Arduino to trigger the crushing action (Figure C). Whenever the Arduino resets, it automatically starts to move the linear actuator. 
+
+![smash](https://i2.wp.com/makezine.com/wp-content/uploads/2016/06/cancrusherdemo.jpg?resize=620%2C346&ssl=1)
+
+
+ ###  Video link for the above project
+
+  [Crushing Cans with the help of arduino powered arm](https://youtu.be/qbWMEIFnq2I)
+
+
+
+
+*.
+
+
+
 
  
 
