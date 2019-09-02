@@ -2,7 +2,7 @@
 
   ## Introduction:-
    A crusher is a machine designed to reduce the volume
-   of materials such as large rocks into smaller rocks,gravel or rock dust
+   of materials such as large rocks into smaller rocks,gravel  or rock dust
    or cups and cans.Crushers may be used to reduce the size,or change the form
    of waste materials,so they can be more easily disposed of or recycled.
    The other purpose is to mix of raw materials,so that pieces of different 
@@ -37,6 +37,27 @@ A gyratory crusher is similar in basic concept to a jaw crusher, consisting of a
 With the rapid development of mining technology, the cone crusher can be divided into four types: compound cone crusher, spring cone crusher, hydraulic cone crusher and gyratory crusher. According to different models, the cone crusher is divided into VSC series cone crusher (compound cone crusher), Symons cone crusher, PY cone crusher, single cylinder hydraulic cone crusher, multi-cylinder hydraulic cone crusher, gyratory crusher, etc.
 
 
+ ![cone crusher](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Portable_Plant_-_Metso_Nordberg_HP300_Close_Circuit_Plant.jpg/220px-Portable_Plant_-_Metso_Nordberg_HP300_Close_Circuit_Plant.jpg)
+           
+
+Portable close circuit cone crushing plant
+
+
+![cornish stamps](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Geevor_waterwheel_stamps.jpg/160px-Geevor_waterwheel_stamps.jpg)
+
+Cornish stamps used in 19th century for breaking tin ore
+
+
+![rock crusher](https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Rock_crusher.jpg/160px-Rock_crusher.jpg)
+
+
+Portable rock crusher from early 20th century
+
+
+![mine rock crusher](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Rock_crusher_jaws.jpg/160px-Rock_crusher_jaws.jpg)
+
+Mine rock crusher
+
 
 
 
@@ -54,6 +75,12 @@ With the rapid development of mining technology, the cone crusher can be divided
 
 
  #  Projects On Crushers
+
+ ## 1.Crushing cans with an arduino powered arm
+
+  
+
+ 
 
 
 
