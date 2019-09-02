@@ -1,4 +1,4 @@
-   # Cup crusher
+
 
   ## Introduction:-
    A crusher is a machine designed to reduce the volume
@@ -37,6 +37,9 @@ A gyratory crusher is similar in basic concept to a jaw crusher, consisting of a
 With the rapid development of mining technology, the cone crusher can be divided into four types: compound cone crusher, spring cone crusher, hydraulic cone crusher and gyratory crusher. According to different models, the cone crusher is divided into VSC series cone crusher (compound cone crusher), Symons cone crusher, PY cone crusher, single cylinder hydraulic cone crusher, multi-cylinder hydraulic cone crusher, gyratory crusher, etc.
 
 
+
+
+
  ## Chart for different types of crushers:-
 
  |Type|Hardness|Abrasion Limit|Moisture content|Main use|
@@ -47,6 +50,14 @@ With the rapid development of mining technology, the cone crusher can be divided
  |Gyratory crushers|Soft to very hard|Abrasive|Dry to slightly wet, not sticky|Heavy mining, quarried materials|
  |Horizontal shaft impactors|Soft to medium hard|Slightly abrasive|Dry or wet, not sticky|Quarried materials,recycling|
  |Jaw crushers|Soft to very hard|No limit|Dry to slightly wet, not sticky|Heavy mining, quarried materials|
+
+
+
+ #  Projects On Crushers
+
+
+
+ 
 
 
  
