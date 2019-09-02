@@ -205,113 +205,62 @@ Push the Reset button on the Arduino to trigger the crushing action (Figure C). 
 
   [Crushing Cans with the help of arduino powered arm](https://youtu.be/qbWMEIFnq2I)
 
+  [simple DIY can crusher](https://youtu.be/PdGrTZt7FmU)
+
+  [Evolution of Can Crusher](https://youtu.be/qssf5wZriec)
+
+  [Automated Can crusher](https://youtu.be/DYM9kJFZgmg)
+
+  [pneumatic can crusher](https://youtu.be/EnyXUR8SEOo)
+
+
+
+
+  
+
+ ## Important Components
+
+###  1.Arduino Megaboard 
+
+
+
+![arduino](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)
+
+
+Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices. Its products are licensed under the GNU Lesser General Public License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software distribution by anyone. Arduino boards are available commercially in preassembled form or as do-it-yourself (DIY) kits.
+
+
+ ### 2.breadboard
+
+
+![breadboard](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/200px-400_points_breadboard.jpg)
+
+
+A breadboard is a construction base for prototyping of electronics. Originally the word referred to a literal bread board, a polished piece of wood used for slicing bread.In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
+
+
+
+### 3.DC Motor
+
+
+![DC motor](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Electric_motor_cycle_2.png/200px-Electric_motor_cycle_2.png)
+
+
+
+![DC motor1](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif/220px-Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif)
+
+
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
 
 
 
 
 
- ## *. Arduino Powered Dixie Cup Crusher
 
 
 
 
-### Equipment needed for this project:
 
-Computer with Solidworks software
-
-3D Printer 
-
-head screwdriver
-
-Set of wrenches
-
-Drill and jobbers drill-bits
-
-Hack Saw
-
-Miter Saw (optional for square cuts) or handsaw
-
-Table Saw (used to cut plywood to size)
-
-Welder (used to weld nuts to metal plate)
-
-Drill-press with proper bits to cut steel plate
-
-Spray paint (used for cosmetic reasons)
-
-Material Used for this project:
-
-
-Arduino Uno & Breadboard
-
-The black box included in our Makecourse kit (optional)
-
-9 volt reversible DC motor
-
-Male to male jumper wires
-
-Female to female jumper wires
-
-H-Bridge for Arduino
-
-Push button (used on breadboard)
-
-3D printed gears
-
-gorilla glue
-
-1/2" HSS drill bit (used to drill holes in steel plate)
-
-5/16" HSS drill bit (used to drill additional holes in steel plate)
-
-Set of Alan keys
-
-(2) 1/4" circular metal rods cut to 11"
-
-(2) 1/4" circular all-thread rods cut to 16"
-
-(1) 1/2" circular all-thread rod cut to 19"
-
-(4) 1/2"-20 hex nuts
-
-(8) 1/4"-20 hex nuts
-
-(2) 1/2" plain washers
-
-(8) 1/4" plain washers
-
-(2) 1/2" split/lock washers
-
-(2) 1/2" shaft collars equipped with set screws
-
-(2) 1/2" shaft bearings
-
-(1) 1/8" x 1/8" square rod cut to 3/4" (going to be used as shaft key)
-
-(7) Drywall screws
-
-(6) #8 x 1" sheet metal screws
-
-(1) sheet of plywood cut to 24" x 14" x 1/8"
-
-(2) 2" x 4" cut to 10"
-
-(1) 4" x 4" cut to 8"
-
-(1) 9 volt DC power source adapter
-
-(1) 1 AC/DC wall adapter to power Arduino
-
-(1) 3.5" x 4" x 1/8" steel plate
-
-
-
-
- ### Step 1: 3D Printing the Gears
-
-
-
-![step1](https://cdn.instructables.com/F65/IQC8/IWCFE3TA/F65IQC8IWCFE3TA.LARGE.jpg?auto=webp&frame=1&fit=bounds)
 
 
 
