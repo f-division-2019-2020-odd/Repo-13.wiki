@@ -254,6 +254,67 @@ A DC motor is any of a class of rotary electrical machines that converts direct 
 
 
 
+### 4.Jump wires
+
+
+![jumpwires](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/A_few_Jumper_Wires.jpg/220px-A_few_Jumper_Wires.jpg)
+
+
+A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
+
+
+
+### 5.H-Bridge for arduino
+
+
+![h-Bridge](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/L298_IMGP4533_wp.jpg/220px-L298_IMGP4533_wp.jpg)
+
+
+![circuit](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/H_bridge.svg/310px-H_bridge.svg.png)
+
+An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.
+
+
+|sl.no|Parts used|Working Principle|links|
+|--|--|--|--|
+|--|Electronics/Mechanical|--|--|
+|1|Arduino|Arduino is a single-board microcontroller meant to make the application more accessible which are interactive objects and its surroundings|[reference](https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/)|
+|2|Breadboard| a bread board is an array of conductive metal clips encased in a box made of white ABS plastic, where each clip is insulated with another clips|[reference](https://www.engineersgarage.com/insight/how-breadboard-works)|
+|3|DC motor|The working of DC motor is based on the principle that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|[reference](https://studyelectrical.com/2014/12/working-principle-of-dc-motor.html)|
+|4|Jumper wire|Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering|[reference](http://blog.sparkfuneducation.com/what-is-jumper-wire)|
+|5|Drill press|WORKING PRINCIPLE The rotating edge of the drill exerts a large force on the work piece and the hole is generated|[reference](https://www.slideshare.net/ashjm/drilling-machine-1)|
+
+
+
+  # Case study
+
+### Need Statement:- Cup crusher
+### Designers:-
+### Clients:-
+### Users:-
+
+
+|Questions|Answers|Objective|Function|Constraint|
+|--|--|--|--|--|
+|Do you want the machine to be user friendly ?|yes|*|||
+|What is the size of the machine?|1.5 feet|||*|
+|Manual or Automatic sensors ?|Automatic|*|||
+|Machine should be portable or not ?|Portable||*||
+|Cups to be crushed at once ?|2|||*|
+|Time needed to crush a single cup ?|10sec|||*|
+|Should it be cost effective ?|yes|*|||
+|Is there any kind of storage for crushed cups ?|No|||*|
+|Is the machine safe to use ?|yes|*|||
+|
+|
+|
+
+
+
+
+
+
+
 
 
 
