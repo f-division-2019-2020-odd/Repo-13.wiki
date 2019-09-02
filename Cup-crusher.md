@@ -83,15 +83,25 @@ Mine rock crusher
 
 
  Arduino Uno microcontroller board
+
 Linear actuator, 6" stroke, 12V 3A.
+
 H-bridge module with L298 chip.
+
 Jumper wires, female to male, Adafruit #826 (2)
+
 Jumper wires, male to male, Adafruit #758 (4)
+
 Adapter, female barrel jack to screw terminal, Adafruit #368
+
 Power supply, 12V 3A Adafruit #352
+
 Wood, 2×4
+
 Plywood scraps
+
 Wood screws
+
 
 ### Step 1:-Wire the circuit
 
@@ -198,7 +208,113 @@ Push the Reset button on the Arduino to trigger the crushing action (Figure C). 
 
 
 
-*.
+
+
+ ## *. Arduino Powered Dixie Cup Crusher
+
+
+
+
+### Equipment needed for this project:
+
+Computer with Solidworks software
+
+3D Printer 
+
+head screwdriver
+
+Set of wrenches
+
+Drill and jobbers drill-bits
+
+Hack Saw
+
+Miter Saw (optional for square cuts) or handsaw
+
+Table Saw (used to cut plywood to size)
+
+Welder (used to weld nuts to metal plate)
+
+Drill-press with proper bits to cut steel plate
+
+Spray paint (used for cosmetic reasons)
+
+Material Used for this project:
+
+
+Arduino Uno & Breadboard
+
+The black box included in our Makecourse kit (optional)
+
+9 volt reversible DC motor
+
+Male to male jumper wires
+
+Female to female jumper wires
+
+H-Bridge for Arduino
+
+Push button (used on breadboard)
+
+3D printed gears
+
+gorilla glue
+
+1/2" HSS drill bit (used to drill holes in steel plate)
+
+5/16" HSS drill bit (used to drill additional holes in steel plate)
+
+Set of Alan keys
+
+(2) 1/4" circular metal rods cut to 11"
+
+(2) 1/4" circular all-thread rods cut to 16"
+
+(1) 1/2" circular all-thread rod cut to 19"
+
+(4) 1/2"-20 hex nuts
+
+(8) 1/4"-20 hex nuts
+
+(2) 1/2" plain washers
+
+(8) 1/4" plain washers
+
+(2) 1/2" split/lock washers
+
+(2) 1/2" shaft collars equipped with set screws
+
+(2) 1/2" shaft bearings
+
+(1) 1/8" x 1/8" square rod cut to 3/4" (going to be used as shaft key)
+
+(7) Drywall screws
+
+(6) #8 x 1" sheet metal screws
+
+(1) sheet of plywood cut to 24" x 14" x 1/8"
+
+(2) 2" x 4" cut to 10"
+
+(1) 4" x 4" cut to 8"
+
+(1) 9 volt DC power source adapter
+
+(1) 1 AC/DC wall adapter to power Arduino
+
+(1) 3.5" x 4" x 1/8" steel plate
+
+
+
+
+ ### Step 1: 3D Printing the Gears
+
+
+
+![step1](https://cdn.instructables.com/F65/IQC8/IWCFE3TA/F65IQC8IWCFE3TA.LARGE.jpg?auto=webp&frame=1&fit=bounds)
+
+
+
 
 
 
