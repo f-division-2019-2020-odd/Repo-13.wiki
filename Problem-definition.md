@@ -1,5 +1,4 @@
 
-# Case study
 
 
 ### Need Statement:- Cup crusher
