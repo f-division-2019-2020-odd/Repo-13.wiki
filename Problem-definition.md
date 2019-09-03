@@ -44,7 +44,7 @@
 |Time needed to crush a single cup ?|10sec|||*|
 |Should it be cost effective ?|yes|*|||		
 |Is there any kind of storage for crushed cups ?|10 cups|||*|
-|type of crushing it should do on cups ?|Rotate||*||
+|should the machine have battery backup or not ?|yes||*||
 |Dispense of the crushed cup ?|yes||*||
 |overall indications ?|yes||*||
 |display of the number of crushed cups ?|yes||*||
@@ -115,7 +115,7 @@
 ## Problem definition 1.1
 
 
-Design a low cost cup crushing machine which should be user friendly and should operate automatically,and should be cost cost effective.
+Design a cup crushing machine which should be user friendly and should operate automatically,and should be cost effective.And the crushing machine should be portable.
 
 
 
@@ -138,7 +138,7 @@ Design a low cost cup crushing machine which should be user friendly and should 
 
 
 
-Design a low cost cup crushing machine which should be user friendly and should operate automatically,and should be cost cost effective.And dimensions of the machine should be 2-2-1 feet(l,b,h).The time to crush a single cup should not exceed 10 seconds.It must store the crushed cups up to some extent and cups to be crushed at once should be two.
+Design a cup crushing machine which should be user friendly and should operate automatically,and should be cost effective,and the machine should be portable.And dimensions of the machine should not exceed 2-2-1 feet(l,b,h).The time to crush a single cup should not exceed 10 seconds.It must store 10 crushed cups.and cups to be crushed at once should be two.
 
 
 
@@ -151,7 +151,7 @@ Design a low cost cup crushing machine which should be user friendly and should 
 
 |sl.no|Functions|
 |--|--|
-|1|The machine should rotate and crush the cups.|
+|1|The machine should have battery backup.|
 |2|Dispensing of crushed cups.|
 |3|Overall indications|
 |4|display of number of cups crushed.|
@@ -167,9 +167,7 @@ Design a low cost cup crushing machine which should be user friendly and should 
 
 
 
-Design a low cost cup crushing machine which should be user friendly and should operate automatically,and should be cost cost effective.And dimensions of the machine should be 2-2-1 feet(l,b,h).The time to crush a single cup should not exceed 10 seconds.It must store the crushed cups up to some extent and cups to be crushed at once should be two.The machine should automatically dispense the cup.It should indicate the crushed cup after crushing is finished. It should display the number of crushed cups.
-
-
+Design a cup crushing machine which should be user friendly and should operate automatically,and should be cost effective.And dimensions of the machine should not exceed 2-2-1 feet(l,b,h).The time to crush a single cup should not exceed 10 seconds.It must store 10 crushed cups,and cups to be crushed at once should be two.The machine should automatically dispense the cup.It should indicate the crushed cup after crushing is finished. It should display the number of crushed cups.The machine should have a battery backup in case of non-availability of electricity.
 
 
 
