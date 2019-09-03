@@ -37,7 +37,7 @@
 |Questions|Answers|Objective|Function|Constraint|
 |--|--|--|--|--|
 |Do you want the machine to be user friendly ?|yes|*|||		
-|What is the size of the machine?|2-2-1feet|||*|
+|What is the size of the machine?|2l 2b 1h feet|||*|
 |Manual or Automatic ?|Automatic|*|||		
 |Machine should be portable or not ?|Portable|*|||	
 |Cups to be crushed at once ?|2|||*|
