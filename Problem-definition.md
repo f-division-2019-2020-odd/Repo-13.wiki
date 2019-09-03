@@ -128,11 +128,8 @@ Design a low cost cup crushing machine which should be user friendly and should 
 |sl.no|Constraints|
 |--|--|
 |1|Size of the machine should be 2-2-1 feet (l,b,h)|
-
 |2|Maximum time to crush a single cup should not exceed 10seconds.|
-
 |3|The machine should store 10 cups.|
-
 |4|the machine should crush 2 cups at a time.|
 
 
@@ -156,11 +153,8 @@ Design a low cost cup crushing machine which should be user friendly and should 
 |sl.no|Functions|
 |--|--|
 |1|The machine should rotate and crush the cups.|
-
 |2|Dispensing of crushed cups.|
-
 |3|Overall indications|
-
 |4|display of number of cups crushed.|
 
 
