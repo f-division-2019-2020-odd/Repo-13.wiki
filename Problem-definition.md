@@ -151,10 +151,10 @@ Design a cup crushing machine which should be user friendly and should operate a
 
 |sl.no|Functions|
 |--|--|
-|1|The machine should have battery backup.|
+|1|Intake of the plastic cups.|
 |2|Dispensing of crushed cups.|
 |3|Overall indications|
-|4|display of number of cups crushed.|
+|4|Display of number of cups crushed.|
 
 
 
