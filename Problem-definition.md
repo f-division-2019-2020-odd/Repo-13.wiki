@@ -47,7 +47,7 @@
 |should the machine have battery backup or not ?|yes||*||
 |Dispense of the crushed cup ?|yes||*||
 |overall indications ?|yes||*||
-|display of the number of crushed cups ?|yes||*||
+|Display of the number of crushed cups ?|yes||*||
 
 
 
@@ -61,7 +61,7 @@
 |sl.no|Objectives|
 |--|--|
 |1|User friendly|
-|2|cost effective|
+|2|Cost effective|
 |3|Automatic|
 |4|Portable|
 
@@ -78,8 +78,8 @@
 |Goals|Automatic|cost effective|user friendly|portable|score|
 |--|--|--|--|--|--|
 |Automatic|**|0|0|0|0|
-|cost effective|1|**|1|1|3|
-|user friendly|1|0|**|0|1|
+|Cost effective|1|**|1|1|3|
+|User friendly|1|0|**|0|1|
 |Portable|1|0|1|**|2|
 
 
@@ -101,9 +101,9 @@
 
 1.Cost effective
 
-2.portable
+2.Portable
 
-3.user friendly
+3.User friendly
 
 4.Automatic
 
@@ -129,7 +129,7 @@ Design a cup crushing machine which should be user friendly and should operate a
 |1|Size of the machine should be 2-2-1 feet (l,b,h)|
 |2|Maximum time to crush a single cup should not exceed 10seconds.|
 |3|The machine should store 10 cups.|
-|4|the machine should crush 2 cups at a time.|
+|4|The machine should crush 2 cups at a time.|
 
 
 
@@ -167,7 +167,7 @@ Design a cup crushing machine which should be user friendly and should operate a
 
 
 
-Design a cup crushing machine which should be user friendly and should operate automatically,and should be cost effective.And dimensions of the machine should not exceed 2-2-1 feet(l,b,h).The time to crush a single cup should not exceed 10 seconds.It must store 10 crushed cups,and cups to be crushed at once should be two.The machine should automatically dispense the cup.It should indicate the crushed cup after crushing is finished. It should display the number of crushed cups.The machine should have a battery backup in case of non-availability of electricity.
+Design a cup crushing machine which should be user friendly and should operate automatically,and should be cost effective.And dimensions of the machine should not exceed 2-2-1 feet(l,b,h).The time to crush a single cup should not exceed 10 seconds.It must store 10 crushed cups,and cups to be crushed at once should be two.The machine should intake the cups.The machine should automatically dispense the cup.It should indicate the crushed cup after crushing is finished. It should display the number of crushed cups.
 
 
 
