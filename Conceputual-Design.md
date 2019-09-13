@@ -1,1 +1,8 @@
 Problem defination:
+
+
+
+|--|--|
+|Inputs|outputs|
+|
+
