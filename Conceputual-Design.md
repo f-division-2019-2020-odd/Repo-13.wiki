@@ -36,6 +36,7 @@
 # Listing function
 
 |Sl.no|Functions|
+|--|--|
 |1.|Intake of the plastic cups.|
 |2.|Dispensing of crushed cups.|
 |3.|Overall indications.|
