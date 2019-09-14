@@ -8,6 +8,7 @@
 
 
 |Sl.no|Inputs|Outputs|
+|--|--|--|
 |1.|Energy(Electrical)|Energy(Sound and Mechanical)|
 |2.|Material(Plastic cups)|material(Crushed cups)|
 |3.|Data(Commands)|Data(Performing operation)|
