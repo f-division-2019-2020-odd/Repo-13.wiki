@@ -36,5 +36,21 @@
 # Listing function
 
 |Sl.no|Functions|
-|1.|
+|1.|Intake of the plastic cups.|
+|2.|Dispensing of crushed cups.|
+|3.|Overall indications.|
+|4.|Display of number of cups crushed.|
 
+
+
+
+
+
+# Function tree
+
+
+
+
+
+
+# Glass box representation
