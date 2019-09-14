@@ -60,3 +60,15 @@
 
 
 ![Glass box](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/Glass%20Box%20-%20Copy123.png?raw=true)
+
+
+
+
+
+
+# Morphological chart
+
+|Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|--|--|--|--|--|--|
+|1.|Intake of cups|Suction|Conveyor|Lift and keep|manual|
+|2.|
