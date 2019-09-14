@@ -7,6 +7,8 @@
 
 
 
+
+
 |Sl.no|Inputs|Outputs|
 |--|--|--|
 |1.|Energy(Electrical)|Energy(Sound and Mechanical)|
@@ -15,5 +17,24 @@
 
 
 
+
+
+
+
+
 # Black Box model
+
+
+![Black Box](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/Black%20Box%20model.png?raw=true)
+
+
+
+
+
+
+
+# Listing function
+
+|Sl.no|Functions|
+|1.|
 
