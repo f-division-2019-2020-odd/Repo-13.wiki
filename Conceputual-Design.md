@@ -57,7 +57,7 @@
 
 
 
-![Function Tree](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/function%20tree.png?raw=true)
+
 
 
 
