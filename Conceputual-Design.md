@@ -15,7 +15,7 @@
 |--|--|--|
 |1.|Energy(Electrical)|Energy(Sound and Mechanical)|
 |2.|Material(Plastic cups)|material(Crushed cups)|
-|3.|Data(Commands)|Data(Performing operation)|
+|3.|Data(Commands)|Data(Indication)|
 
 
 
@@ -41,8 +41,8 @@
 |Sl.no|Functions|
 |--|--|
 |1.|Intake of the plastic cups.|
-|2.|Dispensing of crushed cups.|
-|3.|Overall indications.|
+|2.|Indications|
+|3.|Dispensing of crushed cups.|
 |4.|Display of number of cups crushed.|
 
 
@@ -81,6 +81,6 @@
 |Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|--|
 |1.|Intake of cups|Suction|Conveyor|Lift and keep|manual|
-|2.|Overall indication|L.E.D|Through glowing of light|Through Buzzer||
-|3.|Dispense of crushed cups|Conveyor belts|Suction|Manual||
-|4.|Wireless connectivity|Remote control|Sensors||
+|2.|Overall indication|L.E.D display|Through glowing of light|Through Buzzer||
+|3.|Dispense of crushed cups|Conveyor belts|Suction|Manual|Blower|
+|4.|Wireless connectivity|Bluetooth|Voice control|Wi-fi||
