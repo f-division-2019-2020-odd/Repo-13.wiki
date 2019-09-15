@@ -3,7 +3,7 @@
 
 |Sl.no|Name|Roll.no|
 |--|--|--|
-|1.|Rohit Kinnal||
-|2.|Rohit terdal||
-|3.|Amaresh sunkanoor||
-|4.|Hemanth nayak||
+|1.|Rohit Kinnal|615|
+|2.|Rohit terdal|630|
+|3.|Amaresh sunkanoor|628|
+|4.|Hemanth nayak|631|
