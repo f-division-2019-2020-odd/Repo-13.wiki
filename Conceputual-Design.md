@@ -54,6 +54,13 @@
 
 
 
+![Function Tree](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/function%20tree.png?raw=true)
+
+
+
+
+
+
 # Glass box representation
 
 
@@ -71,6 +78,6 @@
 |Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|--|
 |1.|Intake of cups|Suction|Conveyor|Lift and keep|manual|
-|2.|Overall indication|L.E.D|Trough glowing of light|Trough Buzzer||
-|3.|Dispense of crushed cups|Conveyor belts/manually|Suction|||
-|4.|Wirless conectivity|Remote control|Sensors||
+|2.|Overall indication|L.E.D|Through glowing of light|Through Buzzer||
+|3.|Dispense of crushed cups|Conveyor belts|Suction|Manual||
+|4.|Wireless connectivity|Remote control|Sensors||
