@@ -71,6 +71,6 @@
 |Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|--|
 |1.|Intake of cups|Suction|Conveyor|Lift and keep|manual|
-|2.|Overall indication|L.E.D|Trough glowing of light|||
+|2.|Overall indication|L.E.D|Trough glowing of light|Trough Buzzer||
 |3.|Dispense of crushed cups|Conveyor belts/manually|Suction|||
-|4.|Wirless conectivity|Remote control|||
+|4.|Wirless conectivity|Remote control|Sensors||
