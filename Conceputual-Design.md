@@ -2,7 +2,9 @@
 
 
 
-  ### Design a cup crushing machine which should be user friendly and should operate automatically,and should be cost effective.And dimensions of the machine should not exceed 2-2-1 feet(l,b,h).The time to crush a single cup should not exceed 10 seconds.It must store 10 crushed cups,and cups to be crushed at once should be two.The machine should intake the cups.The machine should automatically dispense the cup.It should indicate the crushed cup after crushing is finished. It should display the number of crushed cups.
+  ###  Design a cup crushing machine which should be user friendly and should operate automatically,and should be cost effective.And dimensions of the machine should not exceed 2-2-1 feet(l,b,h).The time to crush a single cup should not exceed 10 seconds.It must store 10 crushed cups,and cups to be crushed at once should be two.The machine should intake the cups.The machine should automatically dispense the cup.It should indicate the crushed cup after crushing is finished. It should display the number of crushed cups.
+
+
 
 
 
@@ -26,6 +28,7 @@
 
 
 ![Black Box](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/Black%20Box%20model.png?raw=true)
+
 
 
 
