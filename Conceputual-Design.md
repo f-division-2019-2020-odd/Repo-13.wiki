@@ -27,7 +27,7 @@
 # Black Box model
 
 
-![Black Box](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/Black%20Box%20model.png?raw=true)
+
 
 
 
@@ -69,7 +69,7 @@
 
 
 
-![Glass box](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/Glass%20Box%20-%20Copy123.png?raw=true)
+
 
 
 
