@@ -5,10 +5,18 @@
 
 ![Design Idea 1](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/IMG20190930075156.jpg?raw=true)
 
+
+
+
+
 ### Design Idea 2
 
 
 ![Design Idea 2](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/2nd%20design.jpg?raw=true)
+
+
+
+
 
 ### Design Idea 3
 
@@ -17,9 +25,17 @@
 
 
 
+
+
+
+
+
 ### Design Idea 4
 
 ![Design Idea 4](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/4th%20design.jpg?raw=true)
+
+
+
 
 
 ## Identified and prioritized objectives
@@ -30,6 +46,8 @@
 |2.|Portable|
 |3.|User friendly|
 |4.|Automatic|
+
+
 
 
 
@@ -44,6 +62,9 @@
 |4.|automatic|03|
 
 
+
+
+
 ## PUGH chart
 
 
@@ -56,6 +77,8 @@
 ||+ score||9|0|3|
 ||- score||-11|14|14|
 ||total|0|-2|-14|-11|
+
+
 
 
 
