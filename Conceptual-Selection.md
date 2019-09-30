@@ -1,6 +1,25 @@
 # Designs
 
 
+### Design Idea 1
+
+
+
+### Design Idea 2
+
+
+![Design Idea 2](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/2nd%20design.jpg?raw=true)
+
+### Design Idea 3
+
+![Design Idea 3](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/3rd%20design.jpg?raw=true)
+
+
+
+
+### Design Idea 4
+
+![Design Idea 4](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/4th%20design.jpg?raw=true)
 
 
 ## Identified and prioritized objectives
