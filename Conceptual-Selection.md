@@ -3,7 +3,7 @@
 
 ### Design Idea 1
 
-
+![Design Idea 1](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/IMG20190930075156.jpg?raw=true)
 
 ### Design Idea 2
 
