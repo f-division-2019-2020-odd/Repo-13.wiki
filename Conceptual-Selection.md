@@ -70,15 +70,15 @@
 ||portable|0|Machine is portable|
 ||user friendly|0|Operating is not complex|
 ||automatic|0|Can work automatically|
-|2.|cost effective|-8||
-||portable|+6||
-||user friendly|0||
-||automatic|-3||
-|3.|cost effective|-8||
-||portable|-6||
-||user friendly|0||
-||automatic|0||
-|4.|cost effective|-8||
-||portable|-6||
-||user friendly|0||
-||automatic|+3||
+|2.|cost effective|-8|Machine costs higher as compared to others|
+||portable|+6|Machine is easily portable|
+||user friendly|0|Machine is complex to use|
+||automatic|-3|Automatic feature is not there|
+|3.|cost effective|-8|Parts cost very high|
+||portable|-6|Is not handy and portable|
+||user friendly|0|very complex to understand|
+||automatic|0|All functions are not automatic|
+|4.|cost effective|-8|Includes parts which cost high|
+||portable|-6|The machine is very large|
+||user friendly|0|includes complex motor mechanism|
+||automatic|+3|All functions are not automatic|
