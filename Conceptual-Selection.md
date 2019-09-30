@@ -66,19 +66,19 @@
 
 | Design idea |objective|score given|Justification|
 |--|--|--|--|
-|1.|cost effective|||
-||portable|||
-||user friendly|||
-||automatic|||
-|2.|cost effective|||
-||portable|||
-||user friendly|||
-||automatic|||
-|3.|cost effective|||
-||portable|||
-||user friendly|||
-||automatic|||
-|4.|cost effective|||
-||portable|||
-||user friendly|||
-||automatic|||
+|1.|cost effective|0|The machine is cost effective compared to others|
+||portable|0|Machine is portable|
+||user friendly|0|Operating is not complex|
+||automatic|0|Can work automatically|
+|2.|cost effective|-8||
+||portable|+6||
+||user friendly|0||
+||automatic|-3||
+|3.|cost effective|-8||
+||portable|-6||
+||user friendly|0||
+||automatic|0||
+|4.|cost effective|-8||
+||portable|-6||
+||user friendly|0||
+||automatic|+3||
