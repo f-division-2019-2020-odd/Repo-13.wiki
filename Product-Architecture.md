@@ -89,11 +89,14 @@
 
 | Design idea |objective|score given|Justification|
 |--|--|--|--|
-|1.|cost effective|0|The machine is cost effective compared to others|
-||portable|0|Machine is portable|
-||user friendly|0|Operating is not complex|
-||automatic|0|Can work automatically|
-|2.|cost effective|-8|Machine costs higher as compared to others|
+|1.|cost effective|0|The machine is cost effective compared to others because of the linkage mechanism that is being used|
+||portable|0|As the machine does not contain any kind of structure so it is to move the machine from one place to another|
+||user friendly|0|The machine is not complex to operate and can be used by everyone|
+||automatic|0|This design includes all the automatic functions required for a machine to opertate|
+
+|Design idea|objective|score given|Justification|
+|--|--|--|--|
+|2.|cost effective|-8|this design is not that cost effective as compared to previous design because |
 ||portable|+6|Machine is easily portable|
 ||user friendly|0|Machine is complex to use|
 ||automatic|-3|Automatic feature is not there|
