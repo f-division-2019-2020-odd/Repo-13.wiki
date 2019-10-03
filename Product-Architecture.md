@@ -92,12 +92,12 @@
 |1.|cost effective|0|The machine is cost effective compared to others because of the linkage mechanism that is being used|
 ||portable|0|As the machine does not contain any kind of structure so it is to move the machine from one place to another|
 ||user friendly|0|The machine is not complex to operate and can be used by everyone|
-||automatic|0|This design includes all the automatic functions required for a machine to opertate|
+||automatic|0|This design includes all the automatic functions required for a machine to operate|
 
 |Design idea|objective|score given|Justification|
 |--|--|--|--|
-|2.|cost effective|-8|this design is not that cost effective as compared to previous design because |
-||portable|+6|Machine is easily portable|
+|2.|cost effective|-8|this design is not that cost effective as compared to previous design because it includes crank mechanism which is expensive to fit |
+||portable|+6|This design is small in size as compared to others so|
 ||user friendly|0|Machine is complex to use|
 ||automatic|-3|Automatic feature is not there|
 |3.|cost effective|-8|Parts cost very high|
