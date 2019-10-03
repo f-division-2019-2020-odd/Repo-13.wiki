@@ -1,7 +1,9 @@
-# Designs
+# Finalized Design 
 
 
-### Design Idea 1
+
+
+## Design Idea 1
 
 ![Design Idea 1](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/IMG20190930075156.jpg?raw=true)
 
@@ -9,30 +11,6 @@
 
 
 
-### Design Idea 2
-
-
-![Design Idea 2](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/2nd%20design.jpg?raw=true)
-
-
-
-
-
-### Design Idea 3
-
-![Design Idea 3](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/3rd%20design.jpg?raw=true)
-
-
-
-
-
-
-
-
-
-### Design Idea 4
-
-![Design Idea 4](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/4th%20design.jpg?raw=true)
 
 
 
@@ -97,14 +75,23 @@
 |Design idea|objective|score given|Justification|
 |--|--|--|--|
 |2.|cost effective|-8|this design is not that cost effective as compared to previous design because it includes crank mechanism which is expensive to fit |
-||portable|+6|This design is small in size as compared to others so|
-||user friendly|0|Machine is complex to use|
-||automatic|-3|Automatic feature is not there|
-|3.|cost effective|-8|Parts cost very high|
-||portable|-6|Is not handy and portable|
-||user friendly|0|very complex to understand|
-||automatic|0|All functions are not automatic|
-|4.|cost effective|-8|Includes parts which cost high|
-||portable|-6|The machine is very large|
-||user friendly|0|includes complex motor mechanism|
-||automatic|+3|All functions are not automatic|
+||portable|+6|This design is small in size as compared to others so it can be easily moved from one place to another|
+||user friendly|0|This design is not as user friendly as others because its working is primarily based on crank mechanism and if anyone of the cranks stopped working then the whole machine could fail|
+||automatic|-3|The automatic functions that has to be included in this design are very much complex hence it is not as automatic as other designs|
+
+
+
+|Design name|objectives|score given|justification|
+|--|--|--|--|
+|3.|cost effective|-8|As this design includes gear mechanism so one has to take care of individual gears and their drives very carefully|
+||portable|-6|as this design includes Gear mechanism so it becomes very difficult to port the machine because there are chances of gears and the structures getting damaged|
+||user friendly|0|This design is user friendly as in this design we can include what the user wants because it has gear mechanism which can constructed easily |
+||automatic|0|The design can include all the automatic functions as per the users requirements|
+
+
+|Design name|objective|score given|justification|
+|--|--|--|--|
+|4.|cost effective|-8|This last design has two opposite rotating motors so as to crush the cups so it becomes very essential to program both the motors so that they can rotate properly |
+||portable|-6|As this design has motors which are constantly rotating it becomes very difficult for the designer to make this design a portable one|
+||user friendly|0|the user may face issues while using this machine because of its complex architecture |
+||automatic|+3|The one advantage of the machine is it has all the automatic functions a user may need while crushing the cups|
