@@ -95,3 +95,43 @@
 ||portable|-6|As this design has motors which are constantly rotating it becomes very difficult for the designer to make this design a portable one|
 ||user friendly|0|the user may face issues while using this machine because of its complex architecture |
 ||automatic|+3|The one advantage of the machine is it has all the automatic functions a user may need while crushing the cups|
+
+
+
+
+
+
+
+
+
+
+## Clustering of sub-functions and functions
+
+![clustering](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/Clustring.png?raw=true)
+
+
+
+
+
+
+
+
+
+## Identified List of sub-systems
+
+|Sl.no|Sub-systems|
+|--|--|
+|1.|Intake of cups|
+|2.|Indications|
+|3.|Dispensing of cups|
+
+
+
+
+## System Interactions details
+
+
+### Interaction details
+
+
+_**1.Energy interactions :-**_ 
