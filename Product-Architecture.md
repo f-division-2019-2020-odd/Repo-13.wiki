@@ -52,8 +52,8 @@
 |2.|portable|Datum|+|-|-|
 |3.|user friendly|Datum|0|0|0|
 |4.|automatic|Datum|-|0|+|
-||+ score||9|0|3|
-||- score||-11|14|14|
+||+ score|0|9|0|3|
+||- score|0|-11|14|14|
 ||total|0|-2|-14|-11|
 
 
