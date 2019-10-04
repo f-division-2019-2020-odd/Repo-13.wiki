@@ -134,4 +134,8 @@
 ### Interaction details
 
 
-_**1.Energy interactions :-**_ 
+_**1.Energy interactions :-**_ The energy which is needed for the working of machine is Electrical energy.So an electric motor converts electricity to mechanical power.The moving parts in a machine can be rotating(rotating machines) or linear
+(linear machines).In the process of crushing of cups using a cup crusher electrical energy is converted into mechanical energy.Rotational motion of the motors is directly converted  transnational motion of Linkage bar.
+
+
+_**2.Material interactions :-**_
