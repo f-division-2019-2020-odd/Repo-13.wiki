@@ -131,11 +131,30 @@
 ## System Interactions details
 
 
-### Interaction details
+
+### 1.Energy interactions :-
 
 
-_**1.Energy interactions :-**_ The energy which is needed for the working of machine is Electrical energy.So an electric motor converts electricity to mechanical power.The moving parts in a machine can be rotating(rotating machines) or linear
+The energy which is needed for the working of machine is Electrical energy.So an electric motor converts electricity to mechanical power.The moving parts in a machine can be rotating(rotating machines) or linear
 (linear machines).In the process of crushing of cups using a cup crusher electrical energy is converted into mechanical energy.Rotational motion of the motors is directly converted  transnational motion of Linkage bar.
 
 
-_**2.Material interactions :-**_
+### 2.Material interactions :-
+
+
+In the crusher we are crushing plastic cups.Initially they  will be present in their proper size but once they are crushed their volume will reduce,but not their state.So after crushing only the size of the cup is going to reduce.So there is no change in the state of from one subsystem to another.
+
+
+### 3.Data interactions :-
+
+
+The machine includes functions such as displaying the number of crushed cups to the user alerting the user if their is any problem arises while crushing and number of cups dispensed.If all these data has to reach user then they must be processed from one subsystem to another.
+
+
+
+### 4.Spatial interactions :-
+
+
+The proper dimensions of the machine which includes its height,length and breadth has to designed properly.And the working of the model from first subsystem to last subsystem needs to be handled perfectly.The payload of the and ability to work in different conditions must be maintained in the subsystems.
+
+ 
