@@ -157,4 +157,50 @@ The machine includes functions such as displaying the number of crushed cups to 
 
 The proper dimensions of the machine which includes its height,length and breadth has to designed properly.And the working of the model from first subsystem to last subsystem needs to be handled perfectly.The payload of the and ability to work in different conditions must be maintained in the subsystems.
 
+
+
+
+### Subsystem-01
+### Intake of cups
  
+
+|**Interaction**|**Indications**|**Dispensing of cups**|
+|--|--|--|
+|Energy interaction|Yes|Yes|
+|Data interaction|Yes|Yes|
+|Material interaction|Yes|No|
+|Spatial interaction|Yes|Yes|
+
+
+In the Design or prototype of the finalized machine initially the electrical energy is converted into mechanical energy.
+A motor converts the rotational motion into transnational motion of linkage mechanism.The machine works according to the functions provided.After being crushed the volume of the cups will be reduced and they they will move onto the Output conveyor and will be dispensed.So all the subsystems are inter connected and inter related to each other.
+
+
+### Subsystem-02
+### Indications
+
+
+|**Interaction**|**Intake of cups**|**Dispensing of cups**|
+|--|--|--|
+|Energy interaction|No|Yes|
+|Data interaction|No|Yes|
+|Material interaction|Yes|Yes|
+|Spatial interaction|No|Yes|
+
+So in this mode of subsystem there no way interaction between the user and indications to be done by the machine.Because 
+the whole work is now of the sensor which gives the counts the number of cups crushed and displays this with the help of 
+a digital display which is located near the storage for the un-crushed cups.
+
+
+### Subsystem-03
+### Dispensing of cups
+
+|**Interaction**|**Intake of cups**|**Indications**|
+|--|--|--|
+|Energy interaction|No|Yes|
+|Data interaction|No|Yes|
+|Material interaction|Yes|No|
+|Spatial interaction|No|No|
+
+
+Here the machine will automatically dispense the crushed cups with the help of output conveyor which will be located below the crusher and it will dispense the crushed cups into a container.The user will get the count of crushed cups on the digital display.
