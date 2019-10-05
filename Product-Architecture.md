@@ -211,4 +211,22 @@ Here the machine will automatically dispense the crushed cups with the help of o
 ## Components Hierarchy
 
 
-|SL NO|Components|
+|SL NO|Components|Approx cost|
+|--|--|--|
+|1.|Arduino mega 2560|900/-|
+|2.|Dc motors||
+|3.|Wooden boards||
+|4.|Conveyor belts||
+|5.|Storage container||
+|6.|LED display||
+|7.|Sensors||
+|8.|Linkage bars||
+|9.|Battery||
+|10.|Other parts||
+
+|Approx total cost|
+|--|
+||
+
+
+## Geometrical Layout of the finalized design
