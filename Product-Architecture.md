@@ -214,19 +214,19 @@ Here the machine will automatically dispense the crushed cups with the help of o
 |SL NO|Components|Approx cost|
 |--|--|--|
 |1.|Arduino mega 2560|900/-|
-|2.|Dc motors||
-|3.|Wooden boards||
-|4.|Conveyor belts||
-|5.|Storage container||
-|6.|LED display||
-|7.|Sensors||
-|8.|Linkage bars||
-|9.|Battery||
-|10.|Other parts||
+|2.|Dc motors|450/-|
+|3.|Wooden boards|500/-|
+|4.|Conveyor belts|300/-|
+|5.|Storage container|100/-|
+|6.|LED display|150/-|
+|7.|Sensors|200/-|
+|8.|Linkage bars|400/-|
+|9.|Battery|500/-|
+|10.|Other parts|500/-|
 
 |Approx total cost|
 |--|
-||
+|4000/-|
 
 
 ## Geometrical Layout of the finalized design
