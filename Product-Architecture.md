@@ -117,6 +117,12 @@
 
 
 
+
+![Glass box final](https://github.com/f-division-2019-2020-odd/Repo-13/blob/master/Glass%20box%20final.png?raw=true)
+
+
+
+
 ## Identified List of sub-systems
 
 |Sl.no|Sub-systems|
@@ -229,4 +235,3 @@ Here the machine will automatically dispense the crushed cups with the help of o
 |4000/-|
 
 
-## Geometrical Layout of the finalized design
