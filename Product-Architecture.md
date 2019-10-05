@@ -204,3 +204,11 @@ a digital display which is located near the storage for the un-crushed cups.
 
 
 Here the machine will automatically dispense the crushed cups with the help of output conveyor which will be located below the crusher and it will dispense the crushed cups into a container.The user will get the count of crushed cups on the digital display.
+
+
+
+
+## Components Hierarchy
+
+
+|SL NO|Components|
